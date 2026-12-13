@@ -1,0 +1,23 @@
+@media (prefers-reduced-motion: no-preference) {
+    .study-card, .quicklink, .leader-card, .gallery-tile, .metric {
+        transition: transform 220ms ease, box-shadow 220ms ease;
+    }
+    @media (hover:hover) {
+        .quicklink:hover, .study-card:hover, .gallery-tile:hover, .metric:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px #153b3021;
+        }
+    }
+    #hero .hero-photo {animation: school-photo-in 950ms cubic-bezier(.2,.7,.3,1) both}
+    #hero .hero-content {animation: school-copy-in 540ms ease-out both}
+    .desk main > .surface, .desk main > .metric-grid, dialog[open] {
+        animation: school-copy-in 240ms ease-out;
+    }
+    @keyframes school-photo-in {from {opacity:.6;transform:scale(1.045)} to {opacity:1;transform:scale(1)}}
+    @keyframes school-copy-in {from {opacity:.65;transform:translateY(8px)} to {opacity:1;transform:none}}
+}
+.hero-controls [hidden] {display:none}
+@media (prefers-reduced-motion:reduce) {
+    #hero [data-action="hero-play"] {display:none}
+    html {scroll-behavior:auto}
+}

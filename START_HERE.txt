@@ -1,0 +1,27 @@
+PARENT DATABASE + CHILD SCHOOL DATABASES
+
+1. Back up your current project and databases.
+2. Put shahid-school in C:\xampp\htdocs and keep your existing uploads.
+3. Use the NEW config.php, copying your old MySQL connection values into it.
+4. Start Apache and MySQL in XAMPP.
+5. Open http://localhost/shahid-school/parent.php
+   Create the parent organization and a separate parent administrator.
+6. Open http://shahid.localhost/shahid-school/setup.php
+   Upgrade the existing Shahid school or create its first administrator.
+7. Open http://aurora.localhost/shahid-school/setup.php
+   Upgrade or install Aurora separately.
+
+Parent registry: school_parent
+Child databases: shahid_school and aurora_school
+
+The child databases are linked through rows in the parent database. MySQL
+shows them beside each other in phpMyAdmin; databases are not nested folders.
+School staff use their school's admin.php. Parent/network owners use parent.php.
+Existing school accounts and records are retained during upgrade.
+
+Full setup, code locations and evaluator demonstration:
+docs/PARENT_CHILD_DATABASES.md
+
+The registry is authoritative after installation. Manage new schools and
+hostnames in parent.php, rather than editing config/schools.php.
+No test databases, default passwords or test accounts are included.

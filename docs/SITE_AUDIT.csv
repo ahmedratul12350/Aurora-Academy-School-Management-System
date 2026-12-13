@@ -1,0 +1,44 @@
+﻿No,Reference URL,Page label,Template route,Observed state,Inspection date
+1,https://smscu.edu.bd/?page=dynamic_single_content&id=3,History,#/history,Main content empty,2026-11-16
+2,https://smscu.edu.bd/?page=dynamic_single_content&id=116,Managing committee,#/committee,Main content empty,2026-11-16
+3,https://smscu.edu.bd/?page=dynamic_single_content&id=42,About,#/about,Main content empty,2026-11-16
+4,https://smscu.edu.bd/?page=dynamic_single_content&id=44,Meal plan,#/meals,Main content empty,2026-11-16
+5,https://smscu.edu.bd/?page=dynamic_single_content&id=26,Science/computer labs,#/labs,Main content empty,2026-11-16
+6,https://smscu.edu.bd/?page=dynamic_single_content&id=28,Library,#/library,Main content empty,2026-11-16
+7,https://smscu.edu.bd/?page=weekly_syllabus_view&id=121,Academic weekly syllabus,#/weekly-syllabus,Class/department table; tested drilldown returned no content,2026-11-16
+8,https://smscu.edu.bd/?page=weekly_question_view&id=130,Academic WT questions,#/questions,Main content empty,2026-11-16
+9,https://smscu.edu.bd/?page=weekly_ans_sheet_view&id=132,WT answers,#/answers,Main content empty,2026-11-16
+10,https://smscu.edu.bd/?page=syllebus_curriculum&id=16,Curriculum/syllabus,#/syllabus,Date/title/download headers; empty table,2026-11-16
+11,https://smscu.edu.bd/?page=exam_routine&id=18,Exam routine,#/exam-routine,Exam term + session filters,2026-11-16
+12,https://smscu.edu.bd/?page=class_routine&id=76,Class routine,#/class-routine,Shift/medium/class selectors; initially only Morning available,2026-11-16
+13,https://smscu.edu.bd/?page=online_class_view&id=125,Online classes,#/online-classes,Class/department/count table; states 54 videos,2026-11-16
+14,https://smscu.edu.bd/?page=teachers_list&id=8,Teachers and staff,#/teachers,10 initial rows; 8 page links; photo/name/role/mobile columns,2026-11-16
+15,https://smscu.edu.bd/?page=weekly_syllabus_view&id=122,Student weekly syllabus,#/student-syllabus,Class/department list,2026-11-16
+16,https://smscu.edu.bd/?page=weekly_question_view&id=131,Student WT questions,#/student-questions,Class/department list,2026-11-16
+17,https://smscu.edu.bd/?page=dynamic_single_content&id=12,Student information,#/students,Main content empty,2026-11-16
+18,https://smscu.edu.bd/?page=dynamic_single_content&id=13,Attendance,#/attendance,Main content empty,2026-11-16
+19,https://smscu.edu.bd/?page=online_admission&id=134,Online admission,#/admission,Session 2024; 15 rows; Apply test left main content blank,2026-11-16
+20,https://smscu.edu.bd/?page=admission_fee_detailed_info&id=136,Detailed admission fee,#/fees,Main content empty,2026-11-16
+21,https://smscu.edu.bd/?page=dynamic_single_content&id=105,Primary admission,#/primary,Main content empty,2026-11-16
+22,https://smscu.edu.bd/?page=dynamic_single_content&id=52,Secondary admission,#/secondary,Main content empty,2026-11-16
+23,https://smscu.edu.bd/?page=weekly_test_result&id=128,Weekly test result,#/weekly-results,Exam/date/class-list headers; no initial records,2026-11-16
+24,https://smscu.edu.bd/?page=dynamic_single_content&id=137,Assignment Result-2020,#/assignments,Main content empty,2026-11-16
+25,https://smscu.edu.bd/?page=mid_term_result&id=135,Midterm exam result,#/midterm-results,Main content empty,2026-11-16
+26,https://smscu.edu.bd/?page=term-result&id=40,Term/Test Result,#/term-results,Student and term tabs; student ID/term/session filters,2026-11-16
+27,https://smscu.edu.bd/?page=term-result&id=114,Annual Exam,#/annual-results,Same result forms as term/test,2026-11-16
+28,https://smscu.edu.bd/?page=dynamic_single_content&id=100,JSC Test 2019,#/jsc-results,Main content empty,2026-11-16
+29,https://smscu.edu.bd/?page=picture&id=30,Photo gallery,#/gallery,One archive image,2026-11-16
+30,https://smscu.edu.bd/?page=video&id=31,Video gallery,#/videos,Many empty iframe slots; some YouTube IDs; encoding problems,2026-11-16
+31,https://smscu.edu.bd/?page=dynamic_single_content&id=133,Online payment,#/payment,Main content empty,2026-11-16
+32,https://smscu.edu.bd/?page=dynamic_single_content&id=95,Careers,#/careers,Main content empty,2026-11-16
+33,https://smscu.edu.bd/?page=online_admission,Admission CTA,#/admission,Alias of 2024 admission listing,2026-11-16
+34,https://smscu.edu.bd/?page=notice_details&id=175,Homepage notice detail,#/notices/175,December 7 2023 admission item,2026-11-16
+35,https://smscu.edu.bd/?page=all_notice,All notices,#/notices,Historical dated notice list with detail links,2026-11-16
+36,https://smscu.edu.bd/?page=news_details&id=185,Homepage news detail,#/news/185,December 7 2023 admission item,2026-11-16
+37,https://smscu.edu.bd/?page=all_news,All news,#/news,Historical news table,2026-11-16
+38,https://smscu.edu.bd/?page=speech_details&id=54,Chairman message,#/leadership/54,Portrait/name/message,2026-11-16
+39,https://smscu.edu.bd/?page=speech_details&id=53,Managing director message,#/leadership/53,Portrait/name/message,2026-11-16
+40,https://smscu.edu.bd/?page=speech_details&id=52,Principal message,#/leadership/52,Portrait/name/message; inconsistent name spelling,2026-11-16
+41,https://smscu.edu.bd/?page=class-test-result&id=39,Homepage Mid-Term Result,#/class-test-results,Unauthorized access message; term/class test/session form,2026-11-16
+42,https://smscu.edu.bd/?page=online_class_view,Sidebar online school,#/online-classes,Alias of class/count list,2026-11-16
+43,https://smscu.edu.bd/?page=student_login,Student login,#/login,Student ID/password/arithmetic CAPTCHA; not submitted,2026-11-16
